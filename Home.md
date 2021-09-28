@@ -27,8 +27,9 @@ Enumerada
 
 *cursiva*
 
-```
+```c++
 
-jjjjjjj
+int comer(int a){
+}
 
-´´´
+

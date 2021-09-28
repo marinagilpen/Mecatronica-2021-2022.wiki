@@ -15,6 +15,6 @@ llll
 jjj
 
 Lista
-*tarea 1
-*2
-*3
+* tarea 1
+* 2
+* 3

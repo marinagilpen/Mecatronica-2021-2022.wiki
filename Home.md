@@ -24,3 +24,5 @@ Enumerada
 2. 2
 
 **negrita**
+
+*cursiva*
